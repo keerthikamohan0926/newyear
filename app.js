@@ -107,8 +107,8 @@ const S = {
     noLib: 'Could not load the live-sync library. Check your internet connection and reload.'
   },
   ta: {
-    brand: 'அம்முக்குட்டி & மோகன்', gateTitle: 'உனக்காக மட்டும், அம்முக்குட்டி', gateHint: 'நம் ரகசிய எண்ணை உள்ளிடு', gateWrong: 'இல்லை, மீண்டும் முயற்சி 💛',
-    hello: 'இனிய புத்தாண்டு வாழ்த்துகள், அம்முக்குட்டி ❤️', sub26: 'நம் 2026, மாதம் மாதமாக', sub27: 'நம் 2027 இங்கே தொடங்குகிறது. முதல் நாள், இருவரும் சேர்ந்து.',
+    brand: 'கீர்த்தி & மோகன்', gateTitle: 'உனக்காக மட்டும், கீர்த்தி', gateHint: 'நம் ரகசிய எண்ணை உள்ளிடு', gateWrong: 'இல்லை, மீண்டும் முயற்சி 💛',
+    hello: 'இனிய புத்தாண்டு வாழ்த்துகள், கீர்த்தி ❤️', sub26: 'நம் 2026, மாதம் மாதமாக', sub27: 'நம் 2027 இங்கே தொடங்குகிறது. முதல் நாள், இருவரும் சேர்ந்து.',
     countIn: 'புத்தாண்டுக்கு இன்னும்', countDone: '2027 பிறந்துவிட்டது! 🎉',
     navMem: '📷 நினைவுகள்', navSongs: '🎶 நம் பாடல்கள்', navLetters: '💌 கடிதங்கள்', navBoard: '🌟 கனவுப் பலகை',
     memTitle: y => `${y} நினைவுகள்`, memHint: 'ஒரு மாதத்தில் + தட்டி புகைப்படங்களைச் சேர். புகைப்படத்தைத் தட்டினால் பெரிதாகும், பகிரலாம்.',
@@ -117,13 +117,13 @@ const S = {
     songUrl: 'Spotify இணைப்பு', songName: 'பாடல் பெயர் (விருப்பம்)', add: 'சேர்', prev: '◀ முந்தையது', next: 'அடுத்தது ▶',
     noSongs: 'இன்னும் பாடல்கள் இல்லை. முதல் பாடலைச் சேர் 🎶', badLink: 'இது Spotify இணைப்பாகத் தெரியவில்லை.',
     lettersTitle: 'இதயத்திலிருந்து செய்திகள்', lettersHint: 'நம் இருவரும் இங்கே ஒரு கடிதம் எழுதலாம். “எழுது” தட்டி மனதிலிருந்து நேராக எழுது.',
-    letterMohan: 'மோகனின் கடிதம்', letterAmmu: 'அம்முக்குட்டியின் கடிதம்',
+    letterMohan: 'மோகனின் கடிதம்', letterAmmu: 'கீர்த்தியின் கடிதம்',
     write: '✏️ எழுது', edit: '✏️ திருத்து', save: 'சேமி', cancel: 'ரத்து', replay: '🔁 மீண்டும்', share: '↗ பகிர்',
     letterEmpty: '“எழுது” தட்டி மனதிலிருந்து எழுது…', saved: 'சேமிக்கப்பட்டது ✓',
     boardTitle: y => `நம் ${y + 1} கனவுப் பலகை`, boardHint: 'இருவரும் சேர்ந்து நேரலையில் உருவாக்கு. இழுத்து நகர்த்து, தட்டித் தேர்ந்தெடு, ◢ இழுத்து அளவு மாற்று.',
     addNote: '📝 குறிப்பு', addPic: '🖼️ படம்', addSticker: '😊 ஸ்டிக்கர்', notePh: 'நம் கனவு…',
     uploading: 'பதிவேற்றுகிறது', failed: 'ஏதோ பிழை. மீண்டும் முயற்சி செய்.', copied: 'இணைப்பு நகலெடுக்கப்பட்டது', shareMemory: 'நம் நினைவு 💛',
-    close: 'மூடு', footer: 'மோகன், அம்முக்குட்டிக்காக அன்புடன் செய்தது',
+    close: 'மூடு', footer: 'மோகன், கீர்த்திக்காக அன்புடன் செய்தது',
     demo: 'டெமோ முறை: எல்லாம் இந்த சாதனத்தில் மட்டும் சேமிக்கப்படும். நேரலையில் பகிர config.js இல் Supabase விசைகளைச் சேர்.',
     noLib: 'நேரலை இணைப்பு நூலகம் ஏற்றப்படவில்லை. இணையத்தைச் சரிபார்த்து மீண்டும் திற.'
   }
@@ -318,7 +318,7 @@ function initSongs(Y, root) {
 function initLetters(Y, root) {
   const regs = {};
   $$('.letter', root).forEach(card => {
-    const who = card.dataset.who, id = Y + '-' + who, nm = who === 'mohan' ? 'Mohan' : 'Ammukutty';
+    const who = card.dataset.who, id = Y + '-' + who, nm = who === 'mohan' ? 'Mohan' : 'Keerthi';
     const body = $('.typed', card), view = $('.lview', card), ed = $('.ledit', card), ta = $('textarea', ed);
     const bEdit = $('[data-a=edit]', card), bRe = $('[data-a=replay]', card), bSh = $('[data-a=share]', card);
     let text = '', editing = false, seen = false, loaded = false;
