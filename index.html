@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ta">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ammukutty &amp; Mohan · Happy New Year</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#f3e7cf">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Noto+Serif+Tamil:wght@400;700&family=Noto+Sans+Tamil:wght@400;600&family=Playfair+Display:wght@600;800&family=Special+Elite&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="gate">
+  <div class="gcard" id="gcard">
+    <i class="tape"></i>
+    <div class="gicon">💌</div>
+    <h1 data-i18n="gateTitle"></h1>
+    <p class="hint" data-i18n="gateHint"></p>
+    <div class="dots"><i class="dot"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i></div>
+    <p id="gmsg" class="gmsg" role="status"></p>
+    <div class="keys" id="keys"></div>
+    <button class="tab lang" id="glang" type="button"></button>
+  </div>
+</div>
+
+<div id="app" hidden>
+  <div id="demo" class="demo" hidden></div>
+  <header class="top">
+    <div class="brand" data-i18n="brand"></div>
+    <div class="tabs" role="group" aria-label="Year">
+      <button class="tab" data-y="2026" type="button">2026</button>
+      <button class="tab" data-y="2027" type="button">2027</button>
+    </div>
+    <button class="tab lang" id="lang" type="button"></button>
+  </header>
+
+  <section class="hero">
+    <div class="orn">✦ ✧ ✦</div>
+    <h1 id="h1"></h1>
+    <p class="sub" id="hsub"></p>
+    <div class="count" id="count"></div>
+  </section>
+
+  <nav class="jump" aria-label="Sections">
+    <button class="chip" data-go="memories" type="button" data-i18n="navMem"></button>
+    <button class="chip" data-go="songs" type="button" data-i18n="navSongs"></button>
+    <button class="chip" data-go="letters" type="button" data-i18n="navLetters"></button>
+    <button class="chip" data-go="visionboard" type="button" data-i18n="navBoard"></button>
+  </nav>
+
+  <main id="view"></main>
+
+  <footer class="foot">
+    <div class="orn">❦</div>
+    <p data-i18n="footer"></p>
+  </footer>
+</div>
+
+<div id="lb" class="lb" hidden>
+  <div class="lbbox">
+    <img id="lbimg" alt="">
+    <p id="lbcap" class="hand"></p>
+    <div class="lbbtns">
+      <button class="btn rust" id="lbshare" type="button"></button>
+      <button class="btn alt" id="lbclose" type="button"></button>
+    </div>
+  </div>
+</div>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js" defer></script>
+<script src="config.js"></script>
+<script src="app.js" defer></script>
+</body>
+</html>
