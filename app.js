@@ -86,8 +86,8 @@ const MONTHS = {
 };
 const S = {
   en: {
-    brand: 'Ammukutty & Mohan', gateTitle: 'Just for you, Ammukutty', gateHint: 'Enter our secret code', gateWrong: 'Oops, try again 💛',
-    hello: 'Happy New Year, Ammukutty ❤️', sub26: 'Our 2026, one month at a time', sub27: 'Our 2027 starts here. Day 1, together.',
+    brand: 'Keerthi & Mohan', gateTitle: 'Just for you, Keerthi', gateHint: 'Enter our secret code', gateWrong: 'Oops, try again 💛',
+    hello: 'Happy New Year, Keerthi ❤️', sub26: 'Our 2026, one month at a time', sub27: 'Our 2027 starts here. Day 1, together.',
     countIn: 'New Year in', countDone: "It's 2027! 🎉",
     navMem: '📷 Memories', navSongs: '🎶 Our Songs', navLetters: '💌 Letters', navBoard: '🌟 Vision Board',
     memTitle: y => `Memories of ${y}`, memHint: 'Tap + to add photos to a month. Tap a photo to open or share it.',
@@ -96,13 +96,13 @@ const S = {
     songUrl: 'Spotify link', songName: 'Song name (optional)', add: 'Add', prev: '◀ Prev', next: 'Next ▶',
     noSongs: 'No songs yet. Add the first one 🎶', badLink: "That doesn't look like a Spotify link.",
     lettersTitle: 'Messages from the heart', lettersHint: 'Each of us writes a letter here. Tap Write and type straight from the heart.',
-    letterMohan: "Mohan's letter", letterAmmu: "Ammukutty's letter",
+    letterMohan: "Mohan's letter", letterAmmu: "Keerthi's letter",
     write: '✏️ Write', edit: '✏️ Edit', save: 'Save', cancel: 'Cancel', replay: '🔁 Replay', share: '↗ Share',
     letterEmpty: 'Tap Write and type from your heart…', saved: 'Saved ✓',
     boardTitle: y => `Our ${y + 1} Vision Board`, boardHint: 'Build it together, live. Drag to move, tap to select, drag ◢ to resize.',
     addNote: '📝 Note', addPic: '🖼️ Photo', addSticker: '😊 Sticker', notePh: 'Our dream…',
     uploading: 'Uploading', failed: 'Something went wrong. Please try again.', copied: 'Link copied', shareMemory: 'A memory of us 💛',
-    close: 'Close', footer: 'Made with love by Mohan, for Ammukutty',
+    close: 'Close', footer: 'Made with love by Mohan, for Keerthi',
     demo: 'Demo mode: everything is saved only on this device. Add your Supabase keys in config.js to share it live.',
     noLib: 'Could not load the live-sync library. Check your internet connection and reload.'
   },
